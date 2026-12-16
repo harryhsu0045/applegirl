@@ -145,12 +145,12 @@ window.PRODUCTS_DATA = [
       {
         name: "香檳杏",
         hex: "#E8D8C8",
-        images: ["images/demo-heel-beige.jpg"]
+        images: ["images/heel-beige.jpg"]
       },
       {
         name: "玫瑰粉",
         hex: "#B58E93",
-        images: ["images/demo-heel-rose.jpg"]
+        images: ["images/heel-rose.jpg"]
       }
     ],
     sizes: ["35", "36", "37", "38", "39", "40"],
