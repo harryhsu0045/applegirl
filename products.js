@@ -148,9 +148,9 @@ window.PRODUCTS_DATA = [
         images: ["images/heel-beige.jpg"]
       },
       {
-        name: "玫瑰粉",
-        hex: "#B58E93",
-        images: ["images/heel-rose.jpg"]
+        name: "星辰銀",
+        hex: "#C4C4C4",
+        images: ["images/heel-silver.jpg"]
       }
     ],
     sizes: ["35", "36", "37", "38", "39", "40"],
