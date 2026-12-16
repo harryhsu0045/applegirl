@@ -78,7 +78,7 @@ window.PRODUCTS_DATA = [
     id: "ag-002",
     name: "極簡俐落反折小貓跟長靴",
     price: 2880,
-    categories: ["新品上市", "靴款", "高跟/宴會鞋"],
+    categories: ["新品上市", "靴款"],
     description:
       "將優雅晚宴鞋履的尖頭細跟融入寬筒褲管靴中，視覺上瞬間拉長小腿線條、完美修飾腿型。約 5cm 穩固小貓跟，久站跑趴或日常約會都能輕鬆駕馭。",
     fitNote: "版型正常，腳板偏寬者建議選大一碼。",
@@ -112,8 +112,8 @@ window.PRODUCTS_DATA = [
         images: ["images/boot-3-grey.jpg", "images/boot-3-black.jpg"]
       }
     ],
-    sizes: ["35", "36", "37", "38", "39", "40", "41", "42"],
-    outOfStockSizes: ["42"]
+    sizes: ["35", "36", "37", "38", "39", "40"],
+    outOfStockSizes: ["36"]
   },
   {
     id: "ag-004",
@@ -130,8 +130,8 @@ window.PRODUCTS_DATA = [
         images: ["images/boot-4-black.jpg"]
       }
     ],
-    sizes: ["35", "36", "37", "38", "39", "40", "41", "42"],
-    outOfStockSizes: ["35", "41", "42"]
+    sizes: ["35", "36", "37", "38", "39", "40"],
+    outOfStockSizes: ["35", "39"]
   },
   {
     id: "ag-005",
@@ -160,7 +160,7 @@ window.PRODUCTS_DATA = [
     id: "ag-006",
     name: "復古漆皮雙帶方頭瑪莉珍鞋（示範款）",
     price: 2180,
-    categories: ["瑪莉珍鞋", "樂福鞋"],
+    categories: ["瑪莉珍鞋"],
     description:
       "溫柔顯氣質的雙細帶瑪莉珍鞋，可調節金屬小扣環貼合腳背，單穿或搭配白襪都充滿韓系少女感。（此為示意商品，請替換成您的實拍圖）",
     fitNote: "版型正常，依平常尺寸選購即可。",
@@ -177,6 +177,6 @@ window.PRODUCTS_DATA = [
       }
     ],
     sizes: ["35", "36", "37", "38", "39", "40"],
-    outOfStockSizes: ["40"]
+    outOfStockSizes: ["38"]
   }
 ];
