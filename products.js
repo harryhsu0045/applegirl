@@ -153,8 +153,8 @@ window.PRODUCTS_DATA = [
         images: ["images/demo-heel-rose.jpg"]
       }
     ],
-    sizes: ["35", "36", "37", "38", "39", "40", "41", "42"],
-    outOfStockSizes: ["42"]
+    sizes: ["35", "36", "37", "38", "39", "40"],
+    outOfStockSizes: ["40"]
   },
   {
     id: "ag-006",
@@ -166,17 +166,17 @@ window.PRODUCTS_DATA = [
     fitNote: "版型正常，依平常尺寸選購即可。",
     colors: [
       {
-        name: "焦糖棕",
-        hex: "#6B442E",
-        images: ["images/demo-maryjane-brown.jpg"]
+        name: "牛奶米",
+        hex: "#F4EFE4",
+        images: ["images/maryjane-brown.jpg"]
       },
       {
-        name: "質感黑",
+        name: "漆皮黑",
         hex: "#222222",
-        images: ["images/demo-maryjane-black.jpg"]
+        images: ["images/maryjane-black.jpg"]
       }
     ],
-    sizes: ["35", "36", "37", "38", "39", "40", "41", "42"],
-    outOfStockSizes: ["41", "42"]
+    sizes: ["35", "36", "37", "38", "39", "40"],
+    outOfStockSizes: ["40"]
   }
 ];
