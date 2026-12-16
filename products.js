@@ -72,7 +72,7 @@ window.PRODUCTS_DATA = [
     ],
     // 全尺碼與缺貨設定：outOfStock 填入目前缺貨的尺寸（會顯示灰色刪除線）
     sizes: ["35", "36", "37", "38", "39", "40", "41", "42"],
-    outOfStockSizes: ["41", "42"]
+    outOfStockSizes: ["36", "42"]
   },
   {
     id: "ag-002",
