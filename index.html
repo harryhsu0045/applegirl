@@ -33,10 +33,8 @@
   <style>
     html { scroll-behavior: smooth; }
     body { background-color: #FAF7F2; color: #2C2523; }
-    /* 隱藏手機版橫向分類列捲軸 */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    /* 柔和淡入動畫 */
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
@@ -48,7 +46,6 @@
 
   <!-- ==================== 頂部導覽列 (Header) ==================== -->
   <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-espresso/10">
-    <!-- 頂部細標語條 -->
     <div class="bg-rosewood text-white text-[11px] tracking-[0.2em] text-center py-1.5 px-4 uppercase font-light">
       AG PARTY &amp; WEDDING · DESIGN BY KOREA · 逢甲門市同步展示
     </div>
@@ -92,23 +89,20 @@
             aria-label="前往 Apple Girl Instagram"
             class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-espresso/15 bg-white hover:border-rosewood hover:text-rosewood transition-all text-xs tracking-wider shadow-sm"
           >
-            <!-- Instagram SVG Icon -->
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
             </svg>
             <span class="hidden sm:inline">@applegirl_official</span>
-            <span class="sm:hidden">IG 詢問</span>
+            <span class="sm:hidden">IG</span>
           </a>
         </div>
       </div>
 
       <!-- 分類篩選列 -->
       <nav aria-label="商品分類" class="border-t border-espresso/5 py-2.5 overflow-x-auto no-scrollbar">
-        <ul id="category-nav" class="flex items-center sm:justify-center gap-2 sm:gap-5 min-w-max px-1">
-          <!-- 由 JS 動態生成分類按鈕 -->
-        </ul>
+        <ul id="category-nav" class="flex items-center sm:justify-center gap-2 sm:gap-5 min-w-max px-1"></ul>
       </nav>
     </div>
   </header>
@@ -116,10 +110,8 @@
   <!-- ==================== 首頁主視覺輪播 (Hero Banner) ==================== -->
   <section class="relative w-full overflow-hidden bg-sand">
     <div id="hero-carousel" class="relative h-[420px] sm:h-[520px] lg:h-[580px] max-w-[1600px] mx-auto">
-      <!-- 輪播投影片容器（JS 生成） -->
       <div id="hero-slides-container" class="w-full h-full relative"></div>
 
-      <!-- 左右切換箭頭 -->
       <button
         onclick="prevHeroSlide()"
         aria-label="上一張"
@@ -135,14 +127,12 @@
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"/></svg>
       </button>
 
-      <!-- 輪播指示點 -->
       <div id="hero-dots" class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5"></div>
     </div>
   </section>
 
   <!-- ==================== 商品列表區 (Product Grid) ==================== -->
   <main id="catalog-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-    <!-- 區段標題與目前篩選顯示 -->
     <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 sm:mb-12 pb-4 border-b border-espresso/10 gap-3">
       <div>
         <p class="font-serif italic text-rosewood text-sm sm:text-base tracking-[0.15em]">Curated Footwear</p>
@@ -151,16 +141,12 @@
       <div class="flex items-center justify-between sm:justify-end gap-4 text-xs text-taupe">
         <span id="product-count">共 0 款選品</span>
         <span class="hidden sm:inline text-espresso/20">|</span>
-        <span>點擊商品可查看完整尺碼並透過 IG 私訊下單</span>
+        <span>點擊商品可查看完整尺碼並透過 Messenger 私訊下單</span>
       </div>
     </div>
 
-    <!-- 商品網格：手機 2 欄、平板 3 欄、桌機 4 欄 -->
-    <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-12">
-      <!-- 由 JS 動態生成商品卡片 -->
-    </div>
+    <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-12"></div>
 
-    <!-- 當某分類尚無商品時的優雅提示 -->
     <div id="empty-state" class="hidden text-center py-20 px-4">
       <p class="font-serif italic text-2xl text-rosewood mb-2">Coming Soon</p>
       <p class="text-sm text-taupe mb-6">本分類最新韓國選品正陸續上架中，歡迎先逛逛其他熱門鞋款或至 IG 搶先看新品！</p>
@@ -187,7 +173,6 @@
   <footer id="store-info" class="bg-sand border-t border-espresso/10 mt-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12">
-        <!-- 品牌簡介 -->
         <div class="md:col-span-4 space-y-4">
           <div class="flex items-center gap-3">
             <img
@@ -214,7 +199,6 @@
           </a>
         </div>
 
-        <!-- 門市地址與聯絡資訊 -->
         <div class="md:col-span-4 space-y-3 text-sm">
           <h4 class="font-serif text-lg tracking-widest uppercase text-espresso mb-4 border-b border-espresso/10 pb-2">
             Boutique Store｜門市資訊
@@ -229,11 +213,10 @@
           </p>
           <p class="flex items-center gap-2.5 text-taupe">
             <span class="text-rosewood shrink-0">💬</span>
-            <span><strong class="text-espresso font-medium">線上訂購：</strong>點擊商品「前往 IG 私訊購買」由專人為您保留與寄送</span>
+            <span><strong class="text-espresso font-medium">線上訂購：</strong>點擊商品「開啟 Messenger 私訊購買」由專人為您保留與寄送</span>
           </p>
         </div>
 
-        <!-- 營業時間 -->
         <div class="md:col-span-4 space-y-2 text-sm">
           <h4 class="font-serif text-lg tracking-widest uppercase text-espresso mb-4 border-b border-espresso/10 pb-2">
             Opening Hours｜營業時間
@@ -252,7 +235,7 @@
 
       <div class="mt-12 pt-6 border-t border-espresso/10 flex flex-col sm:flex-row items-center justify-between text-xs text-taupe gap-2">
         <p>© 2026 Apple Girl (AG PARTY &amp; WEDDING). All rights reserved.</p>
-        <p>純商品型錄展示｜購買請透過 Instagram @applegirl_official 聯繫</p>
+        <p>純商品型錄展示｜購買請透過 Messenger / Instagram @applegirl_official 聯繫</p>
       </div>
     </div>
   </footer>
@@ -264,7 +247,6 @@
     onclick="if(event.target === this) closeProductModal()"
   >
     <div class="relative bg-cream w-full h-full sm:h-auto sm:max-h-[90vh] sm:max-w-4xl sm:rounded-sm shadow-2xl overflow-y-auto grid grid-cols-1 md:grid-cols-12 animate-fadeIn">
-      <!-- 關閉按鈕 -->
       <button
         onclick="closeProductModal()"
         aria-label="關閉視窗"
@@ -278,11 +260,10 @@
         <div class="relative aspect-[3/4] w-full overflow-hidden bg-white rounded-sm shadow-sm">
           <img id="modal-main-image" src="" alt="" class="w-full h-full object-cover transition-opacity duration-300" />
         </div>
-        <!-- 縮圖列 -->
         <div id="modal-thumbnails" class="flex items-center gap-2.5 mt-3 overflow-x-auto pb-1"></div>
       </div>
 
-      <!-- 右側：商品詳情、選色、選尺寸、IG 下單按鈕 -->
+      <!-- 右側：商品詳情、選色、選尺寸、開啟 Messenger 複製規格按鈕 -->
       <div class="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
         <div>
           <div id="modal-categories" class="flex flex-wrap gap-1.5 mb-2"></div>
@@ -294,7 +275,6 @@
             <p id="modal-fit-note" class="text-xs text-espresso/80 bg-sand/80 px-3 py-2 rounded-sm"></p>
           </div>
 
-          <!-- 顏色選擇 -->
           <div class="mt-6">
             <div class="flex items-center justify-between text-xs mb-2.5">
               <span class="tracking-widest text-taupe uppercase">顏色 Color</span>
@@ -303,7 +283,6 @@
             <div id="modal-color-options" class="flex flex-wrap items-center gap-3"></div>
           </div>
 
-          <!-- 尺寸選擇 -->
           <div class="mt-6">
             <div class="flex items-center justify-between text-xs mb-2.5">
               <span class="tracking-widest text-taupe uppercase">尺寸 Size (EU)</span>
@@ -313,21 +292,20 @@
           </div>
         </div>
 
-        <!-- 購買引導按鈕（無購物車，直接複製並跳轉 IG） -->
+        <!-- ★ 修正後按鈕：開啟 Messenger 並複製商品規格 ★ -->
         <div class="mt-8 pt-5 border-t border-espresso/10 space-y-2.5">
           <button
-            onclick="copyAndGoToIG()"
+            onclick="copyAndOpenMessenger()"
             class="w-full py-3.5 px-5 bg-espresso hover:bg-rosewood text-white text-xs sm:text-sm tracking-[0.12em] transition-colors flex items-center justify-center gap-2.5 shadow-md cursor-pointer"
           >
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            <!-- Messenger Icon SVG -->
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.145 2 11.259c0 2.912 1.453 5.509 3.727 7.205V22l3.405-1.869c.909.252 1.871.387 2.868.387 5.523 0 10-4.145 10-9.259C22 6.145 17.523 2 12 2zm1.006 12.466l-2.548-2.718-4.97 2.718 5.466-5.802 2.61 2.718 4.908-2.718-5.466 5.802z"/>
             </svg>
-            <span>複製選購資訊並前往 IG 私訊購買</span>
+            <span>開啟 Messenger 私訊購買（自動複製規格）</span>
           </button>
           <p class="text-[11px] text-center text-taupe">
-            點擊後將自動複製「品名 / 顏色 / 尺寸 / 價格」，至 IG 聊天室直接貼上即可詢問訂購
+            點擊後將自動複製「品名 / 顏色 / 尺寸 / 價格」並開啟 Messenger 聊天室，進入後直接貼上送出即可
           </p>
         </div>
       </div>
@@ -337,10 +315,10 @@
   <!-- ==================== 提示訊息 Toast ==================== -->
   <div
     id="toast"
-    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-2.5 bg-espresso text-white text-xs sm:text-sm px-5 py-3 rounded-full shadow-xl tracking-wide"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-2.5 bg-espresso text-white text-xs sm:text-sm px-5 py-3 rounded-full shadow-xl tracking-wide max-w-[92vw]"
   >
-    <span class="text-rosewood text-base">✓</span>
-    <span id="toast-message">已複製商品資訊，即將前往 IG 私訊貼上詢問！</span>
+    <span class="text-rosewood text-base shrink-0">✓</span>
+    <span id="toast-message">已複製商品規格！請於 Messenger 對話框直接「貼上」傳送</span>
   </div>
 
   <!-- 載入獨立商品資料檔 -->
@@ -351,27 +329,28 @@
     const config = window.STORE_CONFIG;
     const products = window.PRODUCTS_DATA;
 
+    // ★ 【Messenger 聊天室網址設定】 ★
+    // 1. 預設為直達 IG 私訊聊天室（IG Messenger）：https://ig.me/m/applegirl_official
+    // 2. 若想改為「Facebook 粉絲專頁 Messenger」，請將下方引號內改成：https://m.me/您的FB粉專帳號
+    const MESSENGER_BASE_URL = "https://ig.me/m/applegirl_official";
+
     let currentCategory = "全部商品";
     let heroIndex = 0;
     let heroTimer = null;
 
-    // 記錄每張卡片當前選中的顏色索引
     const cardColorIndex = {};
     products.forEach((p) => (cardColorIndex[p.id] = 0));
 
-    // 彈窗狀態
     let activeProduct = null;
     let modalColorIdx = 0;
     let modalImageIdx = 0;
     let modalSelectedSize = null;
 
-    // 圖片載入失敗時的優雅佔位 SVG（方便未放圖前預覽）
     function getFallbackSvg(label) {
       const text = encodeURIComponent(label || "Apple Girl");
       return `data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='800' viewBox='0 0 600 800'%3E%3Crect width='600' height='800' fill='%23F2ECE4'/%3E%3Ctext x='50%25' y='48%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='28' fill='%239C7C82'%3EAG PARTY %26 WEDDING%3C/text%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='18' fill='%237A706D'%3E%E8%AB%8B%E6%94%BE%E5%85%A5%E5%9C%96%E7%89%87%EF%BC%9A${text}%3C/text%3E%3C/svg%3E`;
     }
 
-    // 初始化分類導覽列
     function renderCategories() {
       const nav = document.getElementById("category-nav");
       nav.innerHTML = config.categories
@@ -405,7 +384,6 @@
       }
     }
 
-    // 初始化首頁輪播
     function renderHero() {
       const container = document.getElementById("hero-slides-container");
       const dots = document.getElementById("hero-dots");
@@ -422,7 +400,6 @@
                 class="w-full h-full object-cover object-center"
                 onerror="this.src='${getFallbackSvg(slide.image)}'"
               />
-              <!-- 漸層遮罩確保文字清晰閱讀 -->
               <div class="absolute inset-0 bg-gradient-to-t from-espresso/70 via-espresso/25 to-transparent sm:bg-gradient-to-r sm:from-espresso/65 sm:via-espresso/25 sm:to-transparent"></div>
               <div class="absolute inset-0 flex items-end sm:items-center p-6 sm:p-14 lg:p-20">
                 <div class="max-w-xl text-white space-y-3 sm:space-y-4">
@@ -487,7 +464,6 @@
       heroTimer = setInterval(nextHeroSlide, 5500);
     }
 
-    // 渲染商品列表
     function renderProducts() {
       const grid = document.getElementById("product-grid");
       const emptyState = document.getElementById("empty-state");
@@ -520,7 +496,6 @@
 
           return `
             <article class="group flex flex-col animate-fadeIn">
-              <!-- 商品圖片（點擊開啟詳細視窗） -->
               <div
                 onclick="openProductModal('${product.id}')"
                 class="relative aspect-[3/4] w-full overflow-hidden bg-sand rounded-sm cursor-pointer shadow-sm"
@@ -547,13 +522,11 @@
                       />`
                     : ""
                 }
-                <!-- 懸停快速檢視提示 -->
                 <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-espresso/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 hidden sm:flex justify-center">
                   <span class="text-[11px] tracking-[0.2em] text-white uppercase">查看尺寸與細節</span>
                 </div>
               </div>
 
-              <!-- 商品文字資訊與色票切換 -->
               <div class="pt-3.5 flex flex-col flex-1 justify-between">
                 <div>
                   <h3
@@ -567,7 +540,6 @@
                   </p>
                 </div>
 
-                <!-- 顏色圓形色票（點擊直接切換該顏色圖片） -->
                 <div class="mt-2.5 flex items-center gap-2 flex-wrap">
                   ${product.colors
                     .map((color, idx) => {
@@ -605,7 +577,6 @@
       renderProducts();
     }
 
-    // ==================== 彈窗控制 (Modal) ====================
     function openProductModal(productId) {
       activeProduct = products.find((p) => p.id === productId);
       if (!activeProduct) return;
@@ -613,7 +584,6 @@
       modalColorIdx = cardColorIndex[productId] || 0;
       modalImageIdx = 0;
 
-      // 預設選取第一個有貨的尺寸
       const firstAvailable = activeProduct.sizes.find(
         (s) => !(activeProduct.outOfStockSizes || []).includes(s)
       );
@@ -640,7 +610,6 @@
       const images = currentColor.images;
       const mainImgSrc = images[modalImageIdx] || images[0];
 
-      // 圖片與縮圖
       const mainImgEl = document.getElementById("modal-main-image");
       mainImgEl.src = mainImgSrc;
       mainImgEl.alt = `${activeProduct.name} - ${currentColor.name}`;
@@ -664,7 +633,6 @@
         })
         .join("");
 
-      // 類別標籤、標題、價錢、介紹
       document.getElementById("modal-categories").innerHTML = activeProduct.categories
         .map(
           (cat) =>
@@ -676,7 +644,6 @@
       document.getElementById("modal-description").textContent = activeProduct.description;
       document.getElementById("modal-fit-note").textContent = `💡 版型建議：${activeProduct.fitNote}`;
 
-      // 顏色選項
       document.getElementById("modal-selected-color-name").textContent = currentColor.name;
       document.getElementById("modal-color-options").innerHTML = activeProduct.colors
         .map((color, idx) => {
@@ -697,7 +664,6 @@
         })
         .join("");
 
-      // 尺寸選項（35~42，缺貨顯示灰色刪除線）
       document.getElementById("modal-selected-size-text").textContent = modalSelectedSize
         ? `已選 ${modalSelectedSize} 號`
         : "請選擇尺寸";
@@ -749,8 +715,8 @@
       renderModalContent();
     }
 
-    // 複製選購資訊並前往 IG 私訊
-    function copyAndGoToIG() {
+    // ★ 複製商品規格並開啟 Messenger 聊天室 ★
+    function copyAndOpenMessenger() {
       if (!activeProduct) return;
       if (!modalSelectedSize) {
         showToast("請先選擇您想要的尺寸喔！");
@@ -760,16 +726,23 @@
       const currentColor = activeProduct.colors[modalColorIdx] || activeProduct.colors[0];
       const message = `您好，我想詢問購買：【${activeProduct.name}】｜顏色：【${currentColor.name}】｜尺寸：【${modalSelectedSize}】｜價格：NT$${activeProduct.price.toLocaleString()}`;
 
-      // 複製到剪貼簿（含舊版瀏覽器與本機 file:// 相容寫法）
+      // 1. 複製規格到剪貼簿（含本機 file:// 相容寫法）
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(message).catch(() => fallbackCopy(message));
       } else {
         fallbackCopy(message);
       }
 
-      showToast("已複製商品資訊，即將前往 IG 私訊貼上詢問！");
-      // 同步開啟避免被瀏覽器阻擋彈跳視窗
-      window.open(config.igUrl, "_blank", "noopener,noreferrer");
+      // 2. 組合 Messenger 連結（若為 FB m.me 連結則自動附加 ?text= 預帶文字）
+      let targetUrl = MESSENGER_BASE_URL;
+      if (targetUrl.includes("m.me/")) {
+        const separator = targetUrl.includes("?") ? "&" : "?";
+        targetUrl = `${targetUrl}${separator}text=${encodeURIComponent(message)}`;
+      }
+
+      // 3. 顯示提示並開啟 Messenger 視窗
+      showToast("已複製商品規格！請於開啟的 Messenger 聊天室直接「貼上」傳送即可");
+      window.open(targetUrl, "_blank", "noopener,noreferrer");
     }
 
     function fallbackCopy(text) {
@@ -795,15 +768,13 @@
       toastTimer = setTimeout(() => {
         toast.classList.add("hidden");
         toast.classList.remove("flex");
-      }, 3600);
+      }, 4500);
     }
 
-    // 支援按 ESC 關閉彈窗
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeProductModal();
     });
 
-    // 啟動初始化
     renderCategories();
     renderHero();
     resetHeroTimer();
